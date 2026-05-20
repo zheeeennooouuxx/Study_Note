@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "409549557460",
+    "project_id": "aplikasicatatantugaskuli-83798",
+    "storage_bucket": "aplikasicatatantugaskuli-83798.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409549557460:android:896c29ce43e0be09c1f541",
+        "android_client_info": {
+          "package_name": "com.example.aplikasicatatantugaskuliah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBk-z0PdQo8QzqY0gNiBaEMhCTLxPCm6Ao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
